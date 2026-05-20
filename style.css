@@ -1,0 +1,115 @@
+:root {
+  /* COLORI PRINCIPALI */
+  --color-bg: #2b2a2a;
+  --color-surface: #cad405;
+
+  /*  TESTO */
+  --color-text: #ffffff;
+
+  /* 📏 FONT SIZE */
+  --fs-xs: 12px;
+  --fs-sm: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 24px;
+  --fs-xxl: 32px;
+}
+/*REGOLE GENERALI*/
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: var(--color-bg); 
+    color: var(--color-text);
+    font-size: var(--fs-md);
+}
+
+a {
+    text-decoration: none;
+        color: var(--color-bg);
+
+}
+ul{
+    list-style: none;
+}
+
+html,body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    margin-top: auto;
+}
+/* RIUTILIZZABILI */
+.button-yellow{
+    background-color: var(--color-surface);
+    color: var(--color-bg);
+}
+.button-yellow:hover{
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+
+/*HEADER*/
+nav {
+    background-color: var(--color-surface);
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* MAIN  */
+#prodotti-section{
+    border: 2px solid var(--color-text);
+    border-radius: 2rem;
+    margin: 2rem;
+    background-color: black;
+}
+#product-list{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+}
+.card{
+    background-color: var(--color-text);
+}
+
+#carrello-section{
+    border: 2px solid var(--color-text);
+    background-color: black;
+
+    border-radius: 2rem;
+    margin: 2rem;
+}
+
+/*FOOTER*/
+footer{
+    background-color: var(--color-surface);
+    color: var(--color-bg);
+
+    display: flex; 
+    flex-direction: column; 
+    align-items: center;
+}
+footer header{
+    padding: 10px;
+}
+
+#footer-social {
+    display: flex;
+    justify-content: center; 
+    gap: 10px;
+}

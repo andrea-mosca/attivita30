@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>attività 30</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Home page</a>
+        </nav>
+    </header>
+    <main>
+        <section class="p-5" id="prodotti-section">
+            <h2 class="text-center mt-2">Lista prodotti</h2>
+            <div class="mb-4">
+                <label for="cerca-prodotto" class="form-label">Inserisci il nome di un prodotto</label>
+                <input type="text" id="cerca-prodotto" class="form-control w-50" name="cerca-prodotto"
+                    placeholder="cerca prodotto">
+            </div>
+            <div id="product-list">
+
+            </div>
+        </section>
+        <section class="p-5" id="carrello-section">
+            <h2 class="text-center mt-2">Carrello</h2>
+            <div id="cart-list" class="d-flex flex-wrap justify-content-center gap-3 p-3"></div>
+            <div class="text-center">
+                <h3>Totale: <span id="totale-carrello"></span>€</h3>
+                <button type="button" class="btn button-yellow" id="conferma-carrello">Conferma carrello</button>
+            </div>
+        </section>
+        <section class="p-5">
+            <h2 class="text-center mt-2">Aggiungi nuovo prodotto</h2>
+            <div>
+                <form id="form-product" class="m-5">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label">Nome prodotto</label>
+                        <input type="text" class="form-control" id="nome" placeholder="Nome prodotto" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="prezzo" class="form-label">Prezzo</label>
+                        <input type="number" class="form-control" id="prezzo" step="0.01"
+                            placeholder="Inserire formato 0.02 es: 15 o 15.33" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="immagine" class="form-label">Url dell'immagine</label>
+                        <input type="text" class="form-control" id="immagine" placeholder="URL dell'immagine" required>
+                    </div>
+
+                    <button type="submit" class="btn button-yellow">Aggiungi prodotto</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <div>
+                <header class="text-center"><strong>Seguici su:</strong></header>
+                <div id="footer-social">
+                    <a href="https://www.linkedin.com/in/andreamoscatelli/"><i class="bi bi-linkedin"></i></a>
+                    <a href="https://github.com/andrea-mosca"><i class="bi bi-github"></i></a>
+                </div>
+            </div>
+            <div>
+                <nav>
+                    <a href="index.html">Home page</a>
+                </nav>
+            </div>
+            <div class="text-center">&copy; Copyright 2026</div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
